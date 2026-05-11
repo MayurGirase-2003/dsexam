@@ -1,0 +1,63 @@
+🔹 1. Open Eclipse
+Open Eclipse IDE
+🔹 2. Create Java Project
+Click:
+File → New → Java Project
+Project Name:
+Assi2_RMI
+Click:
+Finish
+🔹 3. Create Package
+Right click on src
+Select:
+New → Package
+Package name:
+rmi
+Click Finish
+🔹 4. Create Files
+
+Create these 4 classes inside package rmi:
+
+File Name
+Calculator.java
+CalculatorImpl.java
+Server.java
+Client.java
+🔹 5. Add Code
+
+Paste your codes in correct files.
+
+🔹 6. Compile Automatically
+
+👉 Eclipse automatically compiles Java files.
+
+No need:
+
+javac *.java
+🔹 7. Start RMI Registry (IMPORTANT)
+
+Open Ubuntu Terminal:
+
+Go to project folder:
+
+cd workspace/Assi2_RMI/bin
+
+Now run:
+
+rmiregistry
+
+⚠️ Keep this terminal OPEN.
+
+🔹 8. Run Server
+
+In Eclipse:
+
+Right click Server.java
+Select:
+Run As → Java Application
+Output:
+Server ready
+🔹 9. Run Client
+Right click Client.java
+Select:
+Run As → Java Application
